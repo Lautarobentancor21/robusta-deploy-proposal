@@ -37,6 +37,19 @@ Repositorio de evaluación y despliegue de la plataforma **Robusta** (AI SRE con
 - **OpenShift**: guía oficial de Robusta, baseline SCC (sin privileged).
 - **EKS**: instalación estándar; compatible con AWS Managed Prometheus / CloudWatch.
 
+## Canales de alerta (sinks)
+
+A dónde puede disparar el agente — detalle completo y config en [`docs/canales-alertas.md`](docs/canales-alertas.md):
+
+| Grupo | Canales | Rol |
+|-------|---------|-----|
+| Chat de equipo | **MS Teams / Slack**, Discord, Mattermost, Rocket.Chat | Operación diaria; el agente responde e informa acá |
+| Guardia / paging | **PagerDuty, Opsgenie** | Solo incidentes críticos que escalan a humano |
+| ITSM | **ServiceNow, Jira** | Tickets abiertos por el agente, con diagnóstico incluido |
+| Integración interna | Webhook, **Kafka**, DataDog, Mail | Conectar con SIEM/infraestructura existente del banco |
+
+**Routing incluido:** por severidad (critical → guardia, warning → chat), por namespace/equipo, por horario de guardia, silencing con un click desde el chat, y agrupación de incidentes en threads.
+
 ## Puntos clave para compliance
 
 - SOC 2 (reporte bajo NDA) · **read-only por defecto** · audit trail por investigación
