@@ -10,6 +10,7 @@ Repositorio de evaluación y despliegue de la plataforma **Robusta** (AI SRE con
 | Ruta | Contenido |
 |------|-----------|
 | [`docs/pitch-venta.md`](docs/pitch-venta.md) | **Pitch de venta** — el relato para llevar al banco |
+| [`docs/canales-alertas.md`](docs/canales-alertas.md) | Canales de salida (sinks): Teams/Slack, PagerDuty, ServiceNow, webhook + routing |
 | [`docs/propuesta-tecnica.md`](docs/propuesta-tecnica.md) | Propuesta completa: problema, solución, pricing, riesgos, plan |
 | [`install/README.md`](install/README.md) | Proceso de instalación multi-cluster paso a paso |
 | [`install/openshift/values.yaml`](install/openshift/values.yaml) | Values de ejemplo para clusters **OCP** (SCC, rutas monitoring) |
